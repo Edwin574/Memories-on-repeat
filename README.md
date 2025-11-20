@@ -1,6 +1,6 @@
 ## Getting Down Playlist
 
-In celebration of the joy and community I experienced at **Kamilimu**, this project curates a living playlist for graduation day and the moments that follow. The idea is simple: every track captures a shared memory. When a song plays, it should instantly transport someone back to that moment in the ceremony—the laughter, the nerves, the pride—and let them relive how it felt.
+In celebration of the joy and community I experienced at **KamiLimu**, this project curates a living playlist for graduation day and the moments that follow. The idea is simple: every track captures a shared memory. When a song plays, it should instantly transport someone back to that moment in the ceremony—the laughter, the nerves, the pride—and let them relive how it felt.
 
 ## Overview
 - Pulls song and artist data from a shared Google Sheet where all cohort 9 mentees shared tracks.
@@ -51,5 +51,5 @@ pip install -r requirements.txt
 - The scripts skip songs without a Spotify match so the run never stalls—those entries remain absent from the CSV until a URI is found.
 
 ## Contribution
-This repository is open feel free to fork it for your own ceremonies or collective moments. May every track keep the memory of Kamilimu alive whenever the playlist plays. 🎓🎶
+This repository is open feel free to fork it for your own ceremonies or collective moments. May every track keep the memory of KamiLimu alive whenever the playlist plays. 🎓🎶
 
