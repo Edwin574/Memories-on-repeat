@@ -1,0 +1,12 @@
+.env
+
+venv/
+
+spotify_results.csv
+
+.cache
+
+.DS_Store
+
+__pycache__/
+
